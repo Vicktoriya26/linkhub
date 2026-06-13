@@ -1,0 +1,26 @@
+body{
+    font-family: sans-serif;
+    background: #5767d1;
+    color: aliceblue;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    min-height: 100hv;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.link-item{
+    color: aqua;
+    text-decoration: none;
+    background: rgb(208, 108, 227);
+    padding: 10px;
+    border-radius: 10px;
+
+}
